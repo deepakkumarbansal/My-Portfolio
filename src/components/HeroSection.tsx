@@ -35,7 +35,7 @@ const HeroSection = () => {
           
           {/* Subtitle */}
           <h2 className="text-2xl md:text-3xl lg:text-4xl font-semibold mb-4 text-muted-foreground animate-slide-up">
-            AI & Full Stack Developer
+            Full Stack Developer
           </h2>
           
           {/* Description */}
