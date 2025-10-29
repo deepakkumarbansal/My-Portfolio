@@ -45,20 +45,20 @@ const ContactSection = () => {
     {
       icon: Mail,
       label: "Email",
-      value: "deepak.bansal@email.com",
-      href: "mailto:deepak.bansal@email.com"
+      value: "deepakkumarbansal222@gmail.com",
+      href: "mailto:deepakkumarbansal222@gmail.com"
     },
     {
       icon: Linkedin,
       label: "LinkedIn",
-      value: "linkedin.com/in/deepak-bansal",
-      href: "https://linkedin.com/in/deepak-bansal"
+      value: "linkedin.com/in/deepakkumarbansal",
+      href: "https://linkedin.com/in/deepakkumarbansal"
     },
     {
       icon: Github,
       label: "GitHub",
-      value: "github.com/deepakbansal",
-      href: "https://github.com/deepakbansal"
+      value: "github.com/deepakkumarbansal",
+      href: "https://github.com/deepakkumarbansal"
     },
     {
       icon: MapPin,
