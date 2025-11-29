@@ -19,10 +19,10 @@ const ExperienceSection = () => {
       technologies: ["React", "JavaScript", "Tailwind CSS", "Git"]
     },
     {
-      role: "Frontend Developer",
+      role: "Full Stack Developer",
       company: "AskUs Studio",
       type: "Full-time",
-      duration: "Aug 2024 - March 2025",
+      duration: "March 2024 - May 2025",
       icon: Briefcase,
       description: "Worked on MERN stack projects and WordPress development during summer internship.",
       highlights: [
